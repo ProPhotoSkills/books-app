@@ -29,6 +29,7 @@ type Dict = Record<string, string>;
 
 const T: Record<Lang, Dict> = {
   de: {
+    "shelf.wissen": "Wissen zu den Photoguides",
     "lang.label": "Sprache",
     "shelf.sub": "Tippe auf ein Buch, um zu lesen. Dein Lesestand wird auf diesem Gerät gemerkt.",
     "shelf.loading": "Regal wird geladen …",
@@ -36,6 +37,7 @@ const T: Record<Lang, Dict> = {
     "shelf.empty": "Deine Bücher findest du hier, sobald du sie auf prophotoskills.com erworben hast.",
     "shelf.notStarted": "Noch nicht begonnen",
     "shelf.open": "Lesen",
+    "shelf.more": "Inhalt & Leseprobe",
     "shelf.languages": "Sprachen",
     "shelf.notAvailable": "nicht verfügbar",
     "shelf.registerToRead": "Kostenlos lesen",
@@ -101,6 +103,7 @@ const T: Record<Lang, Dict> = {
     "footer.help": "Hilfe",
   },
   en: {
+    "shelf.wissen": "About the photoguides",
     "lang.label": "Language",
     "shelf.sub": "Tap a book to start reading. Your reading position is saved on this device.",
     "shelf.loading": "Loading your shelf …",
@@ -108,6 +111,7 @@ const T: Record<Lang, Dict> = {
     "shelf.empty": "Your books will appear here once you have purchased them on prophotoskills.com.",
     "shelf.notStarted": "Not started yet",
     "shelf.open": "Read",
+    "shelf.more": "Contents & sample",
     "shelf.languages": "Languages",
     "shelf.notAvailable": "not available",
     "shelf.registerToRead": "Read for free",
@@ -173,6 +177,7 @@ const T: Record<Lang, Dict> = {
     "footer.help": "Help",
   },
   fr: {
+    "shelf.wissen": "Tout sur les photoguides",
     "lang.label": "Langue",
     "shelf.sub": "Touche un livre pour commencer la lecture. Ta progression est enregistrée sur cet appareil.",
     "shelf.loading": "Chargement de ta bibliothèque …",
@@ -180,6 +185,7 @@ const T: Record<Lang, Dict> = {
     "shelf.empty": "Tes livres apparaîtront ici dès que tu les auras achetés sur prophotoskills.com.",
     "shelf.notStarted": "Pas encore commencé",
     "shelf.open": "Lire",
+    "shelf.more": "Sommaire & extrait",
     "shelf.languages": "Langues",
     "shelf.notAvailable": "non disponible",
     "shelf.registerToRead": "Lire gratuitement",
@@ -245,6 +251,7 @@ const T: Record<Lang, Dict> = {
     "footer.help": "Aide",
   },
   it: {
+    "shelf.wissen": "Tutto sui photoguide",
     "lang.label": "Lingua",
     "shelf.sub": "Tocca un libro per iniziare a leggere. Il punto di lettura viene salvato su questo dispositivo.",
     "shelf.loading": "Caricamento della libreria …",
@@ -252,6 +259,7 @@ const T: Record<Lang, Dict> = {
     "shelf.empty": "I tuoi libri appariranno qui non appena li avrai acquistati su prophotoskills.com.",
     "shelf.notStarted": "Non ancora iniziato",
     "shelf.open": "Leggi",
+    "shelf.more": "Indice & estratto",
     "shelf.languages": "Lingue",
     "shelf.notAvailable": "non disponibile",
     "shelf.registerToRead": "Leggi gratis",
@@ -317,6 +325,7 @@ const T: Record<Lang, Dict> = {
     "footer.help": "Aiuto",
   },
   es: {
+    "shelf.wissen": "Todo sobre los photoguides",
     "lang.label": "Idioma",
     "shelf.sub": "Toca un libro para empezar a leer. Tu progreso se guarda en este dispositivo.",
     "shelf.loading": "Cargando tu estantería …",
@@ -324,6 +333,7 @@ const T: Record<Lang, Dict> = {
     "shelf.empty": "Tus libros aparecerán aquí en cuanto los hayas comprado en prophotoskills.com.",
     "shelf.notStarted": "Aún no empezado",
     "shelf.open": "Leer",
+    "shelf.more": "Índice y muestra",
     "shelf.languages": "Idiomas",
     "shelf.notAvailable": "no disponible",
     "shelf.registerToRead": "Leer gratis",
@@ -389,6 +399,7 @@ const T: Record<Lang, Dict> = {
     "footer.help": "Ayuda",
   },
   pt: {
+    "shelf.wissen": "Tudo sobre os photoguides",
     "lang.label": "Idioma",
     "shelf.sub": "Toca num livro para começar a ler. O teu progresso fica guardado neste dispositivo.",
     "shelf.loading": "A carregar a tua estante …",
@@ -396,6 +407,7 @@ const T: Record<Lang, Dict> = {
     "shelf.empty": "Os teus livros aparecem aqui assim que os comprares em prophotoskills.com.",
     "shelf.notStarted": "Ainda não começado",
     "shelf.open": "Ler",
+    "shelf.more": "Índice e amostra",
     "shelf.languages": "Idiomas",
     "shelf.notAvailable": "não disponível",
     "shelf.registerToRead": "Ler grátis",
@@ -461,6 +473,7 @@ const T: Record<Lang, Dict> = {
     "footer.help": "Ajuda",
   },
   el: {
+    "shelf.wissen": "Γνώση για τους photoguides",
     "lang.label": "Γλώσσα",
     "shelf.sub": "Πάτησε ένα βιβλίο για να ξεκινήσεις. Το σημείο ανάγνωσης αποθηκεύεται σε αυτή τη συσκευή.",
     "shelf.loading": "Φόρτωση βιβλιοθήκης …",
@@ -468,6 +481,7 @@ const T: Record<Lang, Dict> = {
     "shelf.empty": "Τα βιβλία σου θα εμφανιστούν εδώ μόλις τα αγοράσεις στο prophotoskills.com.",
     "shelf.notStarted": "Δεν έχει ξεκινήσει",
     "shelf.open": "Ανάγνωση",
+    "shelf.more": "Περιεχόμενα & απόσπασμα",
     "shelf.languages": "Γλώσσες",
     "shelf.notAvailable": "μη διαθέσιμο",
     "shelf.registerToRead": "Διάβασε δωρεάν",
@@ -533,6 +547,7 @@ const T: Record<Lang, Dict> = {
     "footer.help": "Βοήθεια",
   },
   ja: {
+    "shelf.wissen": "Photoguide について",
     "lang.label": "言語",
     "shelf.sub": "本をタップすると読み始められます。読書位置はこの端末に保存されます。",
     "shelf.loading": "本棚を読み込んでいます …",
@@ -540,6 +555,7 @@ const T: Record<Lang, Dict> = {
     "shelf.empty": "prophotoskills.com で購入した本がここに表示されます。",
     "shelf.notStarted": "未読",
     "shelf.open": "読む",
+    "shelf.more": "目次と試し読み",
     "shelf.languages": "言語",
     "shelf.notAvailable": "未対応",
     "shelf.registerToRead": "無料で読む",
@@ -606,7 +622,7 @@ const T: Record<Lang, Dict> = {
   },
 };
 
-type Ctx = { lang: Lang; setLang: (l: Lang) => void; t: (key: string, vars?: Record<string, string | number>) => string };
+type Ctx = { lang: Lang; bereit: boolean; setLang: (l: Lang) => void; t: (key: string, vars?: Record<string, string | number>) => string };
 
 const I18nContext = createContext<Ctx | null>(null);
 
@@ -616,9 +632,12 @@ function isLang(x: unknown): x is Lang {
 
 export function I18nProvider({ children }: { children: ReactNode }) {
   const [lang, setLangState] = useState<Lang>("de");
+  // v25: bereit = Sprache aus Speicher/Browser ist geladen (vorher steht kurz „de“ – darauf nicht reagieren)
+  const [bereit, setBereit] = useState(false);
 
   // Gespeicherte Wahl → sonst Sprache des Browsers → sonst Deutsch
   useEffect(() => {
+    setBereit(true);
     const saved = load<string | null>("ppsb_lang", null);
     if (isLang(saved)) return setLangState(saved);
     const nav = (navigator.language || "de").slice(0, 2);
@@ -640,7 +659,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
     return s;
   };
 
-  return <I18nContext.Provider value={{ lang, setLang, t }}>{children}</I18nContext.Provider>;
+  return <I18nContext.Provider value={{ lang, bereit, setLang, t }}>{children}</I18nContext.Provider>;
 }
 
 export function useI18n(): Ctx {
