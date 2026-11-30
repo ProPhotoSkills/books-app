@@ -6,6 +6,7 @@
 // Registrieren in der App (E-Mail + Passwort, Bestätigungsmail), Newsletter nur als freiwilliger Haken
 // (wird mit Zeitpunkt im Konto gespeichert, user_metadata).
 // Google-Play-Regel: hier keine Kauf- oder Produktlinks.
+// v26 (Eric 30.11.: „Ja, bau mal um“): auch „Mit Google anmelden“ – gleiche E-Mail = gleiches Konto wie Lens, Scout, web.
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { createClient, type Session, type SupabaseClient } from "@supabase/supabase-js";
 
@@ -44,6 +45,8 @@ type AuthCtx = {
   /** null = fertig angemeldet · "bestaetigen" = Bestätigungsmail unterwegs · sonst Fehlertext */
   registrieren: (r: Registrierung) => Promise<string | null>;
   abmelden: () => Promise<void>;
+  /** v26: Google (nur wenn GOOGLE_LOGIN an) – leitet zu Google weiter, kommt auf weiter zurück */
+  googleAnmelden: (weiter?: string) => Promise<string | null>;
   passwortVergessen: (email: string) => Promise<string | null>;
   neuesPasswort: (passwort: string) => Promise<string | null>;
 };
@@ -138,6 +141,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       abmelden: async () => {
         await supabase()?.auth.signOut();
         setSession(null);
+      },
+      googleAnmelden: async (weiter) => {
+        const sb = supabase();
+        if (!sb) return "offline";
+        const { error } = await sb.auth.signInWithOAuth({ provider: "google", options: { redirectTo: `${window.location.origin}${weiter ?? "/"}` } });
+        return error ? error.message : null;
       },
       passwortVergessen: async (email) => {
         const sb = supabase();

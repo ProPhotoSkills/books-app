@@ -1,5 +1,11 @@
 # PPS Books – Lese-App (books-app)
 
+> **Neu in v27:** Google-Knopf erscheint erst, wenn sicher ein Browser (auch User-Agent „PPS…Android“ wird erkannt).
+> **Neu in v26:** „Mit Google anmelden“ auf Anmelden und Registrieren (wie Lens v18). Gleiche E-Mail = gleiches Konto,
+> Kauf über Digistore hängt an der E-Mail. Vor dem Hochladen in Supabase „Web Login“ Google aktivieren und
+> `https://books.prophotoskills.workers.dev/**` als Redirect-URL eintragen (Brain 1_web/28_scout/ANLEITUNG_google-login_v1.md).
+> In der Android-App bleibt der Knopf aus. Ausschalten: `GOOGLE_LOGIN = false` in src/lib/login-optionen.ts.
+
 Die Lese-App von ProPhotoSkills: Regal mit den Büchern, Leser im Browser.
 Gleicher Aufbau wie der KI-Coach (Repo `app`): TanStack Start + React + Tailwind, läuft auf Cloudflare Workers.
 

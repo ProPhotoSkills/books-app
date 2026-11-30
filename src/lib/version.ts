@@ -9,7 +9,7 @@
 
 import { useEffect, useState } from "react";
 
-export const WEB_VERSION = "25";
+export const WEB_VERSION = "27";
 
 type Info = { version: string; build: string };
 type CapApp = { getInfo: () => Promise<Info> };
