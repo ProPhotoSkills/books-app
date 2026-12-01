@@ -68,7 +68,7 @@ function Anmelden() {
           </label>
         )}
         {meldung && (
-          <p role="status" className={`rounded-md px-3 py-2 text-sm ${meldung.ok ? "bg-green-50 text-green-800" : "bg-red-50 text-red-700"}`}>
+          <p role="status" className={`rounded-[8px] px-3 py-2 text-sm ${meldung.ok ? "bg-green-50 text-green-800" : "bg-red-50 text-red-700"}`}>
             {meldung.text}
           </p>
         )}
@@ -77,7 +77,7 @@ function Anmelden() {
         </button>
       </form>
       {!vergessen && !kaufbuch && (
-        <p className="mt-5 rounded-md bg-stone-100 px-3 py-2 text-sm text-stone-700">
+        <p className="mt-5 rounded-[8px] bg-stone-100 px-3 py-2 text-sm text-stone-700">
           {t("auth.noAccount")}{" "}
           <Link to="/registrieren" search={{ weiter }} className="font-semibold text-stone-900 underline underline-offset-2">
             {t("auth.register")}
@@ -85,7 +85,7 @@ function Anmelden() {
         </p>
       )}
       {!vergessen && kaufbuch && (
-        <div className="mt-5 rounded-md bg-stone-100 px-3 py-2 text-sm text-stone-700">
+        <div className="mt-5 rounded-[8px] bg-stone-100 px-3 py-2 text-sm text-stone-700">
           <p>{t("auth.freeOnly", { buch: name })}</p>
           <Link
             to="/registrieren"

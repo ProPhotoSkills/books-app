@@ -222,7 +222,7 @@ export function Reader({ buchId, sprache }: { buchId: string; sprache: string })
     <div className="flex h-[100dvh] flex-col" style={{ background: th.bg, color: th.fg }}>
       {/* Obere Leiste */}
       <div className="flex items-center gap-2 px-2 sm:px-4 py-2" style={{ backgroundColor: "#f8e800" }}>
-        <Link to="/" className="inline-flex items-center gap-1 rounded-md px-2 py-1.5 text-sm font-medium text-stone-900 hover:bg-black/10">
+        <Link to="/" className="inline-flex items-center gap-1 rounded-[8px] px-2 py-1.5 text-sm font-medium text-stone-900 hover:bg-black/10">
           <ArrowLeft className="h-4 w-4" /> {t("reader.back")}
         </Link>
         <div className="flex min-w-0 flex-1 items-center justify-center gap-2 text-sm font-semibold text-stone-900">
@@ -231,14 +231,14 @@ export function Reader({ buchId, sprache }: { buchId: string; sprache: string })
         </div>
         <button
           onClick={() => setPanel(panel === "inhalt" ? "none" : "inhalt")}
-          className="rounded-md p-2 text-stone-900 hover:bg-black/10"
+          className="rounded-[8px] p-2 text-stone-900 hover:bg-black/10"
           aria-label={t("reader.toc")}
         >
           <List className="h-5 w-5" />
         </button>
         <button
           onClick={() => setPanel(panel === "schrift" ? "none" : "schrift")}
-          className="rounded-md p-2 text-stone-900 hover:bg-black/10"
+          className="rounded-[8px] p-2 text-stone-900 hover:bg-black/10"
           aria-label={t("reader.font")}
         >
           <Type className="h-5 w-5" />
@@ -275,7 +275,7 @@ export function Reader({ buchId, sprache }: { buchId: string; sprache: string })
               <ul className="space-y-1">
                 {toc.map((item) => (
                   <li key={item.id || item.href}>
-                    <button onClick={() => goTo(item.href)} className="w-full rounded-md px-2 py-1.5 text-left text-sm hover:bg-black/10">
+                    <button onClick={() => goTo(item.href)} className="w-full rounded-[8px] px-2 py-1.5 text-left text-sm hover:bg-black/10">
                       {item.label === "__start__"
                         ? t("reader.start")
                         : /^\d+$/.test(item.label.trim())
@@ -294,9 +294,9 @@ export function Reader({ buchId, sprache }: { buchId: string; sprache: string })
           <Panel title={t("reader.font")} closeLabel={t("close")} onClose={() => setPanel("none")} bg={th.bg} fg={th.fg}>
             <div className="text-xs uppercase tracking-wider opacity-60">{t("reader.size")}</div>
             <div className="mt-2 flex items-center gap-3">
-              <button onClick={() => changeSize(-10)} className="rounded-md border px-3 py-1.5 text-sm" style={{ borderColor: `${th.fg}40` }}>A−</button>
+              <button onClick={() => changeSize(-10)} className="rounded-[8px] border px-3 py-1.5 text-sm" style={{ borderColor: `${th.fg}40` }}>A−</button>
               <span className="w-14 text-center text-sm">{size} %</span>
-              <button onClick={() => changeSize(10)} className="rounded-md border px-3 py-1.5 text-lg" style={{ borderColor: `${th.fg}40` }}>A+</button>
+              <button onClick={() => changeSize(10)} className="rounded-[8px] border px-3 py-1.5 text-lg" style={{ borderColor: `${th.fg}40` }}>A+</button>
             </div>
             <div className="mt-5 text-xs uppercase tracking-wider opacity-60">{t("reader.color")}</div>
             <div className="mt-2 flex gap-2">
@@ -304,7 +304,7 @@ export function Reader({ buchId, sprache }: { buchId: string; sprache: string })
                 <button
                   key={k}
                   onClick={() => changeTheme(k)}
-                  className="rounded-md border px-3 py-1.5 text-sm"
+                  className="rounded-[8px] border px-3 py-1.5 text-sm"
                   style={{
                     background: THEMES[k].bg,
                     color: THEMES[k].fg,
@@ -322,14 +322,14 @@ export function Reader({ buchId, sprache }: { buchId: string; sprache: string })
 
       {/* Untere Leiste */}
       <div className="flex items-center gap-3 px-3 sm:px-6 py-2 text-xs" style={{ borderTop: `1px solid ${th.fg}20` }}>
-        <button onClick={prev} className="rounded-md p-1.5 hover:bg-black/10" aria-label={t("reader.prev")}>
+        <button onClick={prev} className="rounded-[8px] p-1.5 hover:bg-black/10" aria-label={t("reader.prev")}>
           <ChevronLeft className="h-5 w-5" />
         </button>
         <div className="h-1.5 flex-1 overflow-hidden rounded-full" style={{ background: `${th.fg}20` }}>
           <div className="h-full rounded-full" style={{ width: `${pct}%`, backgroundColor: "#f8e800" }} />
         </div>
         <span className="w-10 text-right tabular-nums opacity-70">{pct} %</span>
-        <button onClick={next} className="rounded-md p-1.5 hover:bg-black/10" aria-label={t("reader.next")}>
+        <button onClick={next} className="rounded-[8px] p-1.5 hover:bg-black/10" aria-label={t("reader.next")}>
           <ChevronRight className="h-5 w-5" />
         </button>
       </div>
@@ -359,7 +359,7 @@ function Panel({
     >
       <div className="mb-4 flex items-center justify-between">
         <h2 className="font-semibold">{title}</h2>
-        <button onClick={onClose} className="rounded-md p-1.5 hover:bg-black/10" aria-label={closeLabel}>
+        <button onClick={onClose} className="rounded-[8px] p-1.5 hover:bg-black/10" aria-label={closeLabel}>
           <X className="h-5 w-5" />
         </button>
       </div>

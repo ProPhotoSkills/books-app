@@ -1,5 +1,11 @@
 # PPS Books – Lese-App (books-app)
 
+> **Neu in v29 (Eric 01.12., wie Scout v17 / Lens v21):** Aussehen nach PPS UI-Standard (Brain 15_PPS_CI/UI).
+> Regal-Kopf im Raster: links Books-Icon + gelbes „Books“ + Satz-Feld (`shelf.about`, 13 px, 8 Sprachen),
+> rechts Umschalter Regal | Wissen (gelbe Fläche, aktiv schwarz; ersetzt den Link „Wissen zu den Photoguides“).
+> Kopfleiste so niedrig wie Scout (Logo 28/22 px), Abstand oben wie Scout, Rundung 12 px / Knöpfe 8 px,
+> dunkle Fußzeile mit dezenter Version „Books v29“. Funktionen unverändert.
+>
 > **Neu in v27:** Google-Knopf erscheint erst, wenn sicher ein Browser (auch User-Agent „PPS…Android“ wird erkannt).
 > **Neu in v26:** „Mit Google anmelden“ auf Anmelden und Registrieren (wie Lens v18). Gleiche E-Mail = gleiches Konto,
 > Kauf über Digistore hängt an der E-Mail. Vor dem Hochladen in Supabase „Web Login“ Google aktivieren und

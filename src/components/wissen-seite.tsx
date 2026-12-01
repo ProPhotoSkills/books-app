@@ -74,7 +74,7 @@ function Cover({ buch, sprache, ...rest }: { buch: string; sprache: Sprache } & 
 
 function Karte({ children, id }: { children: React.ReactNode; id?: string }) {
   return (
-    <section id={id} className="mt-6 rounded-xl border border-stone-200 bg-white/92 p-5 shadow-lg backdrop-blur-sm sm:p-7 lg:p-8">
+    <section id={id} className="mt-6 rounded-[12px] border border-stone-200 bg-white/92 p-5 shadow-lg backdrop-blur-sm sm:p-7 lg:p-8">
       {children}
     </section>
   );
@@ -123,7 +123,7 @@ function AuchInHinweis({ buch, sprache }: { buch: string; sprache: Sprache }) {
       buch={buch}
       sprache={ziel}
       lang={ziel}
-      className="mt-3 inline-block rounded-md bg-white/90 px-3 py-1.5 text-sm font-semibold text-stone-800 shadow-sm hover:bg-white"
+      className="mt-3 inline-block rounded-[8px] bg-white/90 px-3 py-1.5 text-sm font-semibold text-stone-800 shadow-sm hover:bg-white"
     >
       {LABEL[ziel].auchIn.replace("{l}", labelFor(ziel))} →
     </WLink>
@@ -168,7 +168,7 @@ export function WissenSeite({ id, w, sprache }: { id: string; w: Wissen; sprache
       <Karte>
         <div className="grid gap-6 md:grid-cols-[minmax(0,1fr)_auto] md:gap-10">
           <div className="order-2 min-w-0 md:order-1">
-            <h1 className="inline-block rounded-md px-2.5 py-1 text-2xl font-bold leading-tight text-stone-800 sm:text-3xl" style={{ backgroundColor: YELLOW }}>
+            <h1 className="inline-block rounded-[8px] px-2.5 py-1 text-2xl font-bold leading-tight text-stone-800 sm:text-3xl" style={{ backgroundColor: YELLOW }}>
               {w.titel}
             </h1>
             <p className="mt-2 text-xs font-semibold uppercase tracking-wider text-stone-500 sm:text-sm">
@@ -184,18 +184,18 @@ export function WissenSeite({ id, w, sprache }: { id: string; w: Wissen; sprache
               {w.fuer}
             </p>
             <div className="mt-5 flex flex-wrap gap-2">
-              <Link to="/" className="inline-flex items-center gap-1.5 rounded-md bg-stone-800 px-3.5 py-2 text-sm font-semibold text-white hover:bg-stone-700">
+              <Link to="/" className="inline-flex items-center gap-1.5 rounded-[8px] bg-stone-800 px-3.5 py-2 text-sm font-semibold text-white hover:bg-stone-700">
                 <BookOpen className="h-4 w-4" /> {frei ? t.lesenFrei : t.lesen}
               </Link>
-              <a href="#leseprobe" className="inline-flex items-center rounded-md border border-stone-800 bg-white px-3.5 py-2 text-sm font-semibold text-stone-800 hover:bg-stone-100">
+              <a href="#leseprobe" className="inline-flex items-center rounded-[8px] border border-stone-800 bg-white px-3.5 py-2 text-sm font-semibold text-stone-800 hover:bg-stone-100">
                 {t.leseprobe}
               </a>
-              <a href="#inhalt" className="inline-flex items-center rounded-md border border-stone-300 bg-white px-3.5 py-2 text-sm font-semibold text-stone-700 hover:bg-stone-100">
+              <a href="#inhalt" className="inline-flex items-center rounded-[8px] border border-stone-300 bg-white px-3.5 py-2 text-sm font-semibold text-stone-700 hover:bg-stone-100">
                 {t.inhalt}
               </a>
             </div>
           </div>
-          <div className="order-1 flex items-start justify-center self-start rounded-lg bg-stone-100 px-5 pb-6 pt-5 md:order-2">
+          <div className="order-1 flex items-start justify-center self-start rounded-[12px] bg-stone-100 px-5 pb-6 pt-5 md:order-2">
             <Cover
               buch={id}
               sprache={sprache}
@@ -229,7 +229,7 @@ export function WissenSeite({ id, w, sprache }: { id: string; w: Wissen; sprache
           <p className="mt-1 text-sm text-stone-500">{t.artikelSub}</p>
           <ul className="mt-4 grid gap-4 sm:grid-cols-2">
             {w.artikel.map((a, i) => (
-              <li key={i} className="flex flex-col rounded-lg border border-stone-200 bg-white p-4">
+              <li key={i} className="flex flex-col rounded-[12px] border border-stone-200 bg-white p-4">
                 <h3 className="text-sm font-bold text-stone-800 sm:text-base">{a.titel}</h3>
                 <p className="mt-2 flex-1 text-sm leading-relaxed text-stone-700">{a.text}</p>
                 {istApp ? (
@@ -303,7 +303,7 @@ export function WeitereBuecher({ aktuell, sprache = "de" }: { aktuell?: string; 
       <ul className="mt-4 grid gap-4 sm:grid-cols-3">
         {ids.map((b) => (
           <li key={b}>
-            <WLink buch={b} sprache={sprache} className="group flex h-full gap-3 rounded-lg border border-stone-200 bg-white p-3 hover:border-stone-400">
+            <WLink buch={b} sprache={sprache} className="group flex h-full gap-3 rounded-[12px] border border-stone-200 bg-white p-3 hover:border-stone-400">
               <Cover buch={b} sprache={sprache} alt="" className="h-24 w-auto object-contain" style={{ filter: COVER_SCHATTEN }} />
               <span className="flex flex-col">
                 <span className="text-sm font-bold text-stone-800 group-hover:underline">{WISSEN[sprache][b].titel}</span>

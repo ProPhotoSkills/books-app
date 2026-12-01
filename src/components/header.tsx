@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 export const PPS_YELLOW = "#f8e800";
 
 /**
- * Kopfzeile im Stil des KI-Coachs (gelber Balken).
+ * Kopfzeile im Stil des KI-Coachs (gelber Balken). v29: Logo 28/22 px, Höhe wie Scout.
  * Google-Play-Regel (KONZEPT_pps-books_v3): in PPS Books keine Links zu
  * Kauf- oder Produktseiten – darum ist das Logo hier kein Link nach draußen.
  */
@@ -16,7 +16,7 @@ export function Header({ right }: { right?: ReactNode }) {
           <img
             src="/assets/photoskills-logo.png"
             alt="ProPhotoSkills"
-            className="h-7 sm:h-8 w-auto max-w-[220px] object-contain"
+            className="h-[22px] sm:h-7 w-auto max-w-[220px] object-contain"
           />
         </Link>
         <div className="flex items-center gap-2 shrink-0">{right}</div>
