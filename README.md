@@ -1,5 +1,7 @@
 # PPS Books – Lese-App (books-app)
 
+> **Neu in v30 (Eric 01.12.):** hellere Fassung des Books-Icons (Brain 1_web/17_books-app/ICON_books_v1.png) überall eingesetzt: Titel-Icon, Favicons, App-Icons 192/512, Apple-Touch-Icon, icon.png. Sonst wie v29.
+
 > **Neu in v29 (Eric 01.12., wie Scout v17 / Lens v21):** Aussehen nach PPS UI-Standard (Brain 15_PPS_CI/UI).
 > Regal-Kopf im Raster: links Books-Icon + gelbes „Books“ + Satz-Feld (`shelf.about`, 13 px, 8 Sprachen),
 > rechts Umschalter Regal | Wissen (gelbe Fläche, aktiv schwarz; ersetzt den Link „Wissen zu den Photoguides“).
