@@ -62,23 +62,14 @@ function Shelf() {
           {/* v10 (Eric 13.11.): Hintergrund 20 % heller, damit die dunkle Schrift lesbar ist */}
           <div className="absolute inset-0 bg-white/20" />
           <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-transparent to-black/35" />
-          <div className="relative max-w-6xl mx-auto px-4 sm:px-6 pt-6 pb-12">
-            {/* v29: Kopf nach PPS UI-Standard wie Scout v17 / Lens v21 (Eric 01.12.: „Scout ist Chef“) –
-                links Icon + „Books“ + Satz-Feld, rechts Umschalter Regal | Wissen (gelbe Fläche, aktiv schwarz) */}
-            <div className="grid grid-cols-1 items-center gap-4 lg:grid-cols-3 lg:gap-5">
-              <div className="flex min-w-0 flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-5 lg:col-span-2">
-                <h1
-                  className="flex shrink-0 items-center gap-3 text-[40px] font-extrabold leading-none tracking-tight sm:text-[48px]"
-                  style={{ textShadow: "0 2px 18px rgba(0,0,0,0.45), 0 1px 3px rgba(0,0,0,0.35)" }}
-                >
-                  <img src="/android-chrome-192x192.png" alt="" width={43} height={43} className="h-[36px] w-[36px] rounded-[22%] shadow-[0_2px_10px_rgba(0,0,0,0.35)] sm:h-[43px] sm:w-[43px]" />
-                  {/* Eric 13.11.: oben steht nur „Books“ – an dieser Stelle sind Bücher. */}
-                  <span style={{ color: YELLOW }}>Books</span>
-                </h1>
-                <p className="w-full min-w-0 flex-1 rounded-[12px] bg-white/85 px-3 py-2 text-[13px] font-medium leading-[1.35] text-stone-900 shadow-sm">
-                  {t("shelf.about")}
-                </p>
-              </div>
+          <div className="relative max-w-6xl mx-auto px-4 sm:px-6 pt-5 pb-12">
+            {/* v31: PPS UI-Standard v3 wie Scout v20 – „Books“ steht jetzt in der Kopfleiste (App-Marke),
+                hier links nur das Satz-Feld, rechts der Umschalter Regal | Wissen; alle Abstände 20 px */}
+            <h1 className="sr-only">PPS Books</h1>
+            <div className="grid grid-cols-1 items-center gap-5 lg:grid-cols-3">
+              <p className="w-full min-w-0 rounded-[12px] bg-white/85 px-3 py-2 text-[13px] font-medium leading-[1.35] text-stone-900 shadow-sm lg:col-span-2">
+                {t("shelf.about")}
+              </p>
               {/* v22-Link zu den Wissensseiten steckt jetzt im Umschalter (steht weiter im Server-HTML) */}
               <nav className="flex w-full rounded-[12px] bg-[#f8e800] p-[5px] shadow-[0_10px_24px_rgba(0,0,0,0.18)]" aria-label="Books">
                 <span aria-current="page" className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-[8px] bg-[#111] px-3 py-2 text-sm font-bold text-white shadow">
@@ -95,7 +86,7 @@ function Shelf() {
             {katalog && katalog.buecher.length === 0 && <Hinweis text={t("shelf.empty")} />}
 
             {katalog && katalog.buecher.length > 0 && (
-              <ul className="mt-6 flex flex-col gap-5 sm:gap-8">
+              <ul className="mt-5 flex flex-col gap-5">
                 {sortiert(katalog.buecher).map((b) => (
                   <BuchKachel key={b.id} buch={b} lang={lang} />
                 ))}

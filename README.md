@@ -1,5 +1,7 @@
 # PPS Books – Lese-App (books-app)
 
+> **Neu in v31 (Eric 04.12., PPS UI-Standard v3 wie Scout v20 / Lens v22):** Kopfleiste mit App-Marke (Books-Icon 44/34 px, „Books“ dunkel, ProPhotoSkills-Logo daneben bzw. auf dem Handy mit „by“ darunter), Anmelden auf dem Handy nur als Icon, großer gelber Titel im Regal entfällt, alle Abstände zwischen Kästen 20 px. Kopfleiste 61 px (Handy 51 px).
+
 > **Neu in v30 (Eric 01.12.):** hellere Fassung des Books-Icons (Brain 1_web/17_books-app/ICON_books_v1.png) überall eingesetzt: Titel-Icon, Favicons, App-Icons 192/512, Apple-Touch-Icon, icon.png. Sonst wie v29.
 
 > **Neu in v29 (Eric 01.12., wie Scout v17 / Lens v21):** Aussehen nach PPS UI-Standard (Brain 15_PPS_CI/UI).
