@@ -33,7 +33,11 @@ export const Route = createRootRoute({
       // Statusleiste und Anmelden/Sprachen sind auf dem Handy nicht antippbar (Eric 15.11.)
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "PPS Books" },
-      { name: "description", content: "PPS Books – deine ProPhotoSkills-Bücher lesen." },
+      { name: "description", content: "PPS Books – deine Photoguides, immer dabei: die ProPhotoSkills-Bücher lesen, im Browser und in der App, in 8 Sprachen." },
+      // v35: og-Angaben für geteilte Links
+      { property: "og:type", content: "website" },
+      { property: "og:site_name", content: "PPS Books" },
+      { property: "og:title", content: "PPS Books – deine Photoguides, immer dabei" },
       { name: "author", content: "ProPhotoSkills" },
       // v20: Bing-Verifizierung (Eric 22.11.: „Der Bing-Tag fehlt in der Books-App“) – gleicher Code
       // wie KI-Coach und public/BingSiteAuth.xml (Brain 0_grundlagen/02_infrastruktur/bing-webmaster/).

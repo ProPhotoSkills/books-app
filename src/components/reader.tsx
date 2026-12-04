@@ -32,6 +32,10 @@ export function Reader({ buchId, sprache }: { buchId: string; sprache: string })
   const [titel, setTitel] = useState<string>(buchId);
   const posKey = lesestandKey(buchId, sprache, "pos");
   const pctKey = lesestandKey(buchId, sprache, "pct");
+  // v33: zuletzt geöffnetes Buch merken – der gelbe „Lesen“-Knopf der Handy-Leiste öffnet es wieder
+  useEffect(() => {
+    save("ppsb_zuletzt", { buch: buchId, sprache });
+  }, [buchId, sprache]);
 
   // Titel aus dem Katalog des Tors
   useEffect(() => {

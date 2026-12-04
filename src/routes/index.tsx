@@ -1,6 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { BookOpen, Lightbulb, Lock } from "lucide-react";
+import { BookOpen, Lock } from "lucide-react";
+import { BooksUmschalter } from "@/components/umschalter";
+import { TITEL_DE, useTitelMitSlogan } from "@/lib/titel";
 
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
@@ -14,7 +16,7 @@ import { load } from "@/lib/storage";
 import { WISSEN, istSprache, type Sprache } from "@/lib/wissen";
 
 export const Route = createFileRoute("/")({
-  head: () => ({ meta: [{ title: "PPS Books" }] }),
+  head: () => ({ meta: [{ title: TITEL_DE }] }),
   component: Shelf,
 });
 
@@ -24,6 +26,7 @@ const YELLOW = "#f8e800";
 const COVER_SCHATTEN = "drop-shadow(0 6px 4px rgba(0,0,0,0.18)) drop-shadow(0 2px 1px rgba(0,0,0,0.10))";
 
 function Shelf() {
+  useTitelMitSlogan(); // v35
   const { lang, t } = useI18n();
   const [katalog, setKatalog] = useState<Katalog | null>(null);
   const [fehler, setFehler] = useState(false);
@@ -71,14 +74,7 @@ function Shelf() {
                 {t("shelf.about")}
               </p>
               {/* v22-Link zu den Wissensseiten steckt jetzt im Umschalter (steht weiter im Server-HTML) */}
-              <nav className="flex w-full rounded-[12px] bg-[#f8e800] p-[5px] shadow-[0_10px_24px_rgba(0,0,0,0.18)]" aria-label="Books">
-                <span aria-current="page" className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-[8px] bg-[#111] px-3 py-2 text-sm font-bold text-white shadow">
-                  <BookOpen className="h-4 w-4" /> {t("nav.shelf")}
-                </span>
-                <Link to="/wissen" className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-[8px] px-3 py-2 text-sm font-bold text-stone-900 transition hover:bg-black/5">
-                  <Lightbulb className="h-4 w-4" /> {t("nav.wissen")}
-                </Link>
-              </nav>
+              <BooksUmschalter aktiv="regal" />
             </div>
 
             {fehler && <Hinweis text={t("shelf.error")} />}
@@ -86,7 +82,7 @@ function Shelf() {
             {katalog && katalog.buecher.length === 0 && <Hinweis text={t("shelf.empty")} />}
 
             {katalog && katalog.buecher.length > 0 && (
-              <ul className="mt-5 flex flex-col gap-5">
+              <ul id="regal-liste" className="mt-5 flex scroll-mt-3 flex-col gap-5">
                 {sortiert(katalog.buecher).map((b) => (
                   <BuchKachel key={b.id} buch={b} lang={lang} />
                 ))}

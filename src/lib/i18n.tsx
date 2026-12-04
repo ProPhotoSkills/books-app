@@ -34,6 +34,8 @@ const T: Record<Lang, Dict> = {
     "shelf.sub": "Tippe auf ein Buch, um zu lesen. Dein Lesestand wird auf diesem Gerät gemerkt.",
     "shelf.about": "Deine Photoguides von ProPhotoSkills: lesen im Browser und in der App, in mehreren Sprachen. Tippe auf ein Buch, um zu lesen, dein Lesestand wird auf diesem Gerät gemerkt. Unter Wissen findest du das Wichtigste aus den Büchern zum Nachschlagen.", // v29: Satz-Feld oben
     "nav.shelf": "Regal",
+    "nav.read": "Lesen",
+    "nav.account": "Konto",
     "nav.wissen": "Wissen",
     "shelf.loading": "Regal wird geladen …",
     "shelf.error": "Das Regal konnte gerade nicht geladen werden. Bitte später noch einmal versuchen.",
@@ -113,6 +115,8 @@ const T: Record<Lang, Dict> = {
     "shelf.sub": "Tap a book to start reading. Your reading position is saved on this device.",
     "shelf.about": "Your ProPhotoSkills photoguides: read in the browser and in the app, in several languages. Tap a book to start reading, your position is saved on this device. Under Knowledge you can look up the key ideas from the books.", // v29: Satz-Feld oben
     "nav.shelf": "Shelf",
+    "nav.read": "Read",
+    "nav.account": "Account",
     "nav.wissen": "Knowledge",
     "shelf.loading": "Loading your shelf …",
     "shelf.error": "Your shelf could not be loaded right now. Please try again later.",
@@ -192,6 +196,8 @@ const T: Record<Lang, Dict> = {
     "shelf.sub": "Touche un livre pour commencer la lecture. Ta progression est enregistrée sur cet appareil.",
     "shelf.about": "Tes photoguides ProPhotoSkills : à lire dans le navigateur et dans l’app, en plusieurs langues. Touche un livre pour lire, ta progression est enregistrée sur cet appareil. Sous Savoir, retrouve l’essentiel des livres.", // v29: Satz-Feld oben
     "nav.shelf": "Étagère",
+    "nav.read": "Lire",
+    "nav.account": "Compte",
     "nav.wissen": "Savoir",
     "shelf.loading": "Chargement de ta bibliothèque …",
     "shelf.error": "Ta bibliothèque n'a pas pu être chargée. Réessaie plus tard.",
@@ -271,6 +277,8 @@ const T: Record<Lang, Dict> = {
     "shelf.sub": "Tocca un libro per iniziare a leggere. Il punto di lettura viene salvato su questo dispositivo.",
     "shelf.about": "I tuoi photoguide ProPhotoSkills: da leggere nel browser e nell’app, in più lingue. Tocca un libro per leggere, il punto di lettura viene salvato su questo dispositivo. In Sapere trovi l’essenziale dei libri da consultare.", // v29: Satz-Feld oben
     "nav.shelf": "Scaffale",
+    "nav.read": "Leggi",
+    "nav.account": "Account",
     "nav.wissen": "Sapere",
     "shelf.loading": "Caricamento della libreria …",
     "shelf.error": "Non è stato possibile caricare la libreria. Riprova più tardi.",
@@ -350,6 +358,8 @@ const T: Record<Lang, Dict> = {
     "shelf.sub": "Toca un libro para empezar a leer. Tu progreso se guarda en este dispositivo.",
     "shelf.about": "Tus photoguides de ProPhotoSkills: léelos en el navegador y en la app, en varios idiomas. Toca un libro para leer, tu progreso se guarda en este dispositivo. En Saber encuentras lo esencial de los libros para consultar.", // v29: Satz-Feld oben
     "nav.shelf": "Estante",
+    "nav.read": "Leer",
+    "nav.account": "Cuenta",
     "nav.wissen": "Saber",
     "shelf.loading": "Cargando tu estantería …",
     "shelf.error": "No se pudo cargar tu estantería. Inténtalo de nuevo más tarde.",
@@ -429,6 +439,8 @@ const T: Record<Lang, Dict> = {
     "shelf.sub": "Toca num livro para começar a ler. O teu progresso fica guardado neste dispositivo.",
     "shelf.about": "Os teus photoguides da ProPhotoSkills: lê no navegador e na app, em várias línguas. Toca num livro para ler, o teu progresso fica guardado neste dispositivo. Em Saber encontras o essencial dos livros para consultar.", // v29: Satz-Feld oben
     "nav.shelf": "Estante",
+    "nav.read": "Ler",
+    "nav.account": "Conta",
     "nav.wissen": "Saber",
     "shelf.loading": "A carregar a tua estante …",
     "shelf.error": "Não foi possível carregar a tua estante. Tenta novamente mais tarde.",
@@ -508,6 +520,8 @@ const T: Record<Lang, Dict> = {
     "shelf.sub": "Πάτησε ένα βιβλίο για να ξεκινήσεις. Το σημείο ανάγνωσης αποθηκεύεται σε αυτή τη συσκευή.",
     "shelf.about": "Οι photoguides σου από την ProPhotoSkills: διάβασε στον browser και στην εφαρμογή, σε πολλές γλώσσες. Πάτησε ένα βιβλίο για να διαβάσεις, το σημείο ανάγνωσης αποθηκεύεται σε αυτή τη συσκευή. Στη Γνώση βρίσκεις τα βασικά των βιβλίων.", // v29: Satz-Feld oben
     "nav.shelf": "Ράφι",
+    "nav.read": "Ανάγνωση",
+    "nav.account": "Λογαριασμός",
     "nav.wissen": "Γνώση",
     "shelf.loading": "Φόρτωση βιβλιοθήκης …",
     "shelf.error": "Η βιβλιοθήκη δεν μπόρεσε να φορτωθεί. Δοκίμασε ξανά αργότερα.",
@@ -587,6 +601,8 @@ const T: Record<Lang, Dict> = {
     "shelf.sub": "本をタップすると読み始められます。読書位置はこの端末に保存されます。",
     "shelf.about": "ProPhotoSkills のフォトガイド：ブラウザとアプリで、複数の言語で読めます。本をタップすると読み始められ、読書位置はこの端末に保存されます。「ナレッジ」では本の要点を調べられます。", // v29: Satz-Feld oben
     "nav.shelf": "本棚",
+    "nav.read": "読む",
+    "nav.account": "アカウント",
     "nav.wissen": "ナレッジ",
     "shelf.loading": "本棚を読み込んでいます …",
     "shelf.error": "本棚を読み込めませんでした。しばらくしてからもう一度お試しください。",

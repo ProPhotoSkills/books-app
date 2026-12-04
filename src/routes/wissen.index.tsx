@@ -25,12 +25,8 @@ function Uebersicht() {
   const s = istSprache(lang) ? lang : "de";
   return (
     <WissenRahmen sprache={s}>
-      <h1 className="text-4xl font-bold tracking-tight sm:text-5xl" style={{ color: "#f8e800", textShadow: "0 2px 18px rgba(0,0,0,0.45), 0 1px 3px rgba(0,0,0,0.35)" }}>
-        {LABEL[s].wissen}
-      </h1>
-      <p className="mt-3 max-w-2xl text-lg font-medium text-stone-900 drop-shadow-sm">
-        {LABEL[s].uebersichtSub}
-      </p>
+      {/* v32: Satz steht oben im Satz-Feld (UI-Standard v3), kein großer gelber Titel mehr */}
+      <h1 className="sr-only">{LABEL[s].wissen}</h1>
       <WeitereBuecher sprache={s} />
     </WissenRahmen>
   );

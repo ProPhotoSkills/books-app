@@ -1,5 +1,13 @@
 # PPS Books – Lese-App (books-app)
 
+> **Neu in v35 (Eric 04.12.):** Tab-Titel im Regal „PPS Books – deine Photoguides, immer dabei“, folgt der Sprache (8 Sprachen, `src/lib/titel.ts`). Auch Beschreibung, og:title und Manifest-Name. Wissensseiten und Leser behalten ihre Titel.
+
+> **Neu in v34 (Eric 04.12.):** Knopf „Hilfe“ aus der Handy-Leiste entfernt (er öffnete nur die Support-Mail, die weiter in der Fußzeile steht). Die Leiste hat jetzt vier Knöpfe: Regal · Wissen · **Lesen** · Konto. Geändert: `src/components/books-leiste.tsx`, `src/components/unten-leiste.tsx` (Anzahl der Knöpfe frei), `src/lib/version.ts`.
+
+> **Neu in v33 (Eric 04.12.: Handy-Leiste wie Scout v21, PPS UI-Standard v4):** Auf dem Handy (unter 640 px) steht unten eine feste Leiste: Regal · Wissen · **Lesen** (gelber Knopf in der Mitte, öffnet das zuletzt gelesene Buch; noch keins gelesen → Bücherliste) · Hilfe · Konto. Der Umschalter Regal | Wissen oben ist auf dem Handy ausgeblendet. Neue Dateien: `src/components/unten-leiste.tsx`, `src/components/books-leiste.tsx`. Am Desktop unverändert.
+
+> **Neu in v32 (Eric 04.12., Wissensseiten nach PPS UI-Standard v3):** Wissen-Übersicht und Buch-Wissensseiten haben jetzt dieselbe Breite wie das Regal (max. 1152 px), oben dasselbe Satz-Feld und den Umschalter Regal | Wissen (Wissen aktiv), alle Abstände zwischen Kästen 20 px. Großer gelber Titel „Wissen“ entfällt. Umschalter als eigene Komponente `src/components/umschalter.tsx` (Regal und Wissen nutzen dieselbe).
+
 > **Neu in v31 (Eric 04.12., PPS UI-Standard v3 wie Scout v20 / Lens v22):** Kopfleiste mit App-Marke (Books-Icon 44/34 px, „Books“ dunkel, ProPhotoSkills-Logo daneben bzw. auf dem Handy mit „by“ darunter), Anmelden auf dem Handy nur als Icon, großer gelber Titel im Regal entfällt, alle Abstände zwischen Kästen 20 px. Kopfleiste 61 px (Handy 51 px).
 
 > **Neu in v30 (Eric 01.12.):** hellere Fassung des Books-Icons (Brain 1_web/17_books-app/ICON_books_v1.png) überall eingesetzt: Titel-Icon, Favicons, App-Icons 192/512, Apple-Touch-Icon, icon.png. Sonst wie v29.

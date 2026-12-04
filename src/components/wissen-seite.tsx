@@ -6,6 +6,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { LanguageSwitcher } from "@/components/language-switcher";
 import { KontoKnopf } from "@/components/konto-knopf";
+import { BooksUmschalter } from "@/components/umschalter";
 import { gateUrl } from "@/lib/books";
 import { REIHENFOLGE, MODULE } from "@/lib/buchtexte";
 import { LANGS, labelFor, useI18n } from "@/lib/i18n";
@@ -33,14 +34,22 @@ export function WissenRahmen({ children, sprache = "de" }: { children: React.Rea
           style={{
             backgroundImage: "url(/assets/heli-bg.webp)",
             backgroundSize: "cover",
-            backgroundPosition: "center top",
-            backgroundAttachment: "fixed",
+            backgroundPosition: "center",
             minHeight: "calc(100dvh - 64px - 64px)",
           }}
         >
           <div className="absolute inset-0 bg-white/20" />
           <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-transparent to-black/35" />
-          <div className="relative max-w-5xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-14">{children}</div>
+          {/* v32: PPS UI-Standard v3 wie das Regal – gleiche Breite, Satz-Feld + Umschalter oben, alle Abstände 20 px */}
+          <div className="relative max-w-6xl mx-auto px-4 sm:px-6 pt-5 pb-12">
+            <div className="grid grid-cols-1 items-center gap-5 lg:grid-cols-3">
+              <p className="w-full min-w-0 rounded-[12px] bg-white/85 px-3 py-2 text-[13px] font-medium leading-[1.35] text-stone-900 shadow-sm lg:col-span-2">
+                {LABEL[sprache].uebersichtSub}
+              </p>
+              <BooksUmschalter aktiv="wissen" />
+            </div>
+            <div className="mt-5 flex flex-col gap-5">{children}</div>
+          </div>
         </section>
       </main>
       <Footer />
@@ -74,7 +83,7 @@ function Cover({ buch, sprache, ...rest }: { buch: string; sprache: Sprache } & 
 
 function Karte({ children, id }: { children: React.ReactNode; id?: string }) {
   return (
-    <section id={id} className="mt-6 rounded-[12px] border border-stone-200 bg-white/92 p-5 shadow-lg backdrop-blur-sm sm:p-7 lg:p-8">
+    <section id={id} className="rounded-[12px] border border-stone-200 bg-white/92 p-5 shadow-lg backdrop-blur-sm sm:p-7 lg:p-8">
       {children}
     </section>
   );
@@ -157,12 +166,15 @@ export function WissenSeite({ id, w, sprache }: { id: string; w: Wissen; sprache
 
   return (
     <WissenRahmen sprache={sprache}>
+      {/* v32: Brotkrumen, Sprachen, Hinweis als ein Block im 20-px-Stapel */}
+      <div>
       <nav className="text-xs font-medium text-stone-800/80 sm:text-sm">
         <Link to="/" className="hover:underline">Books</Link> <span className="opacity-60">›</span>{" "}
         <Link to="/wissen" className="hover:underline">{t.wissen}</Link> <span className="opacity-60">›</span> <span>{w.titel}</span>
       </nav>
       <SprachLeiste buch={id} sprache={sprache} />
       <AuchInHinweis buch={id} sprache={sprache} />
+      </div>
 
       {/* Kopf: Titel + Cover */}
       <Karte>
